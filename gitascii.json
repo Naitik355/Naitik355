@@ -1,5 +1,4 @@
 {
-  "username": "Naitik355",
   "widgets": [
     {
       "widgetId": "header",
@@ -11761,10 +11760,5 @@
     "themeMode": "dark",
     "templateStyle": "native"
   },
-  "templateId": "terminal",
-  "profileSlug": "default",
-  "metadata": {
-    "revision": "rev_1797154147214_4jxbt",
-    "updatedAt": "2026-12-13T09:29:09.220Z"
-  }
+  "templateId": "terminal"
 }
