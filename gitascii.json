@@ -1,4 +1,5 @@
 {
+  "username": "Naitik355",
   "widgets": [
     {
       "widgetId": "header",
@@ -46,7 +47,8 @@
         "customEmail": "aggarwalnaitik993@gmail.com",
         "animationType": "fade-in",
         "animationPreviewKey": 2,
-        "borderColor": "#060606"
+        "borderColor": "#7a7a7a",
+        "hideBorder": false
       },
       "locked": false,
       "visible": true,
@@ -57,11 +59,11 @@
       "widgetId": "languages",
       "name": "Languages Widget",
       "position": {
-        "x": 0,
-        "y": 402
+        "x": 16,
+        "y": 404
       },
       "size": {
-        "width": 536,
+        "width": 512,
         "height": 160
       },
       "config": {
@@ -69,7 +71,8 @@
         "langsLayout": "bars",
         "animationType": "flip-x",
         "animationPreviewKey": 1,
-        "borderColor": "#060606"
+        "borderColor": "#7a7a7a",
+        "hideBorder": false
       },
       "locked": false,
       "visible": true,
@@ -81,7 +84,7 @@
       "name": "Tech-stack Widget",
       "position": {
         "x": 544,
-        "y": 402
+        "y": 404
       },
       "size": {
         "width": 240,
@@ -107,7 +110,8 @@
         "showTitle": false,
         "animationType": "flip-y",
         "animationPreviewKey": 2,
-        "borderColor": "#060606"
+        "borderColor": "#7a7a7a",
+        "hideBorder": false
       },
       "locked": false,
       "visible": true,
@@ -11675,7 +11679,7 @@
           "#f87171"
         ],
         "showTitle": false,
-        "borderColor": "#060606"
+        "borderColor": "#7a7a7a"
       },
       "locked": false,
       "visible": true,
@@ -11760,5 +11764,10 @@
     "themeMode": "dark",
     "templateStyle": "native"
   },
-  "templateId": "terminal"
+  "templateId": "terminal",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1797154504137_hcpp0",
+    "updatedAt": "2026-12-13T09:35:07.678Z"
+  }
 }
