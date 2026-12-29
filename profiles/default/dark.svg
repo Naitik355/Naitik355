@@ -111,7 +111,7 @@
       <rect class="" x="0" y="0" width="470" height="280" fill="#060606" stroke="#7a7a7a" stroke-width="1" rx="0" />
       
       <text class="anim-target" x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14" style="animation-delay: 0ms; transform-origin: center;"><tspan class="anim-target" fill="#2d1f3f" style="animation-delay: 13ms; transform-origin: center;">─</tspan><tspan class="anim-target" fill="#55ffff" style="animation-delay: 25ms; transform-origin: center;"> Naitik355@github </tspan><tspan class="anim-target" fill="#2d1f3f" style="animation-delay: 38ms; transform-origin: center;">──────────────────────────────────</tspan></text>
-<text class="anim-target" x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14" style="animation-delay: 50ms; transform-origin: center;"><tspan class="anim-target" fill="#ff3366" style="animation-delay: 63ms; transform-origin: center;">. Uptime: </tspan><tspan class="anim-target" fill="#4d3a66" style="animation-delay: 75ms; transform-origin: center;">................</tspan><tspan class="anim-target" fill="#e6fbfb" style="animation-delay: 88ms; transform-origin: center;"> 2 years, 3 months, 29 days</tspan></text>
+<text class="anim-target" x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14" style="animation-delay: 50ms; transform-origin: center;"><tspan class="anim-target" fill="#ff3366" style="animation-delay: 63ms; transform-origin: center;">. Uptime: </tspan><tspan class="anim-target" fill="#4d3a66" style="animation-delay: 75ms; transform-origin: center;">.........................</tspan><tspan class="anim-target" fill="#e6fbfb" style="animation-delay: 88ms; transform-origin: center;"> 2 years, 4 months</tspan></text>
 <text class="anim-target" x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14" style="animation-delay: 100ms; transform-origin: center;"><tspan class="anim-target" fill="#ff3366" style="animation-delay: 113ms; transform-origin: center;">. Location: </tspan><tspan class="anim-target" fill="#4d3a66" style="animation-delay: 125ms; transform-origin: center;">...................................</tspan><tspan class="anim-target" fill="#e6fbfb" style="animation-delay: 138ms; transform-origin: center;"> India</tspan></text>
 <text class="anim-target" x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14" style="animation-delay: 150ms; transform-origin: center;"><tspan class="anim-target" fill="#ff3366" style="animation-delay: 163ms; transform-origin: center;">. Languages: </tspan><tspan class="anim-target" fill="#4d3a66" style="animation-delay: 175ms; transform-origin: center;">................</tspan><tspan class="anim-target" fill="#e6fbfb" style="animation-delay: 188ms; transform-origin: center;"> Python, C++, JavaScript</tspan></text>
 <text class="anim-target" x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14" style="animation-delay: 200ms; transform-origin: center;"><tspan class="anim-target" fill="#2d1f3f" style="animation-delay: 213ms; transform-origin: center;">─</tspan><tspan class="anim-target" fill="#55ffff" style="animation-delay: 225ms; transform-origin: center;"> Contact </tspan><tspan class="anim-target" fill="#2d1f3f" style="animation-delay: 238ms; transform-origin: center;">───────────────────────────────────────────</tspan></text>
@@ -1010,6 +1010,7 @@
 <rect class="c-widget_028ed9ca-15f0-48e8-b977-f5f614fc813a" style="animation-delay:1.188s" x="718.4772727272727" y="128.4090909090909" width="10.454545454545455" height="10.454545454545455" rx="2.5" fill="#161b22"><title>2026-12-26: 0 contributions</title></rect>
 <rect class="c-widget_028ed9ca-15f0-48e8-b977-f5f614fc813a" style="animation-delay:0.936s" x="731.5454545454545" y="50" width="10.454545454545455" height="10.454545454545455" rx="2.5" fill="#161b22"><title>2026-12-27: 0 contributions</title></rect>
 <rect class="c-widget_028ed9ca-15f0-48e8-b977-f5f614fc813a" style="animation-delay:0.981s" x="731.5454545454545" y="63.06818181818182" width="10.454545454545455" height="10.454545454545455" rx="2.5" fill="#161b22"><title>2026-12-28: 0 contributions</title></rect>
+<rect class="c-widget_028ed9ca-15f0-48e8-b977-f5f614fc813a" style="animation-delay:1.026s" x="731.5454545454545" y="76.13636363636364" width="10.454545454545455" height="10.454545454545455" rx="2.5" fill="#161b22"><title>2026-12-29: 0 contributions</title></rect>
 <text x="626.2045454545455" y="155.8" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
 <rect x="632.2045454545455" y="147.47727272727275" width="10.454545454545455" height="10.454545454545455" rx="2.2" fill="#161b22"/>
 <rect x="645.2727272727274" y="147.47727272727275" width="10.454545454545455" height="10.454545454545455" rx="2.2" fill="#450a0a"/>
@@ -1020,7 +1021,7 @@
 <text x="742" y="155.8" fill="#7d8590" font-size="10" text-anchor="end">More</text>
 <line x1="0" y1="171.93181818181822" x2="764" y2="171.93181818181822" stroke="#7a7a7a" stroke-opacity="0.25"/>
 <text x="22" y="195.93181818181822" font-size="13" fill="#39d353"><tspan font-weight="700">459</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
-<text x="742" y="195.93181818181822" font-size="12" fill="#7d8590" text-anchor="end">Dec 28, 2025 &#8594; Dec 28, 2026</text>
+<text x="742" y="195.93181818181822" font-size="12" fill="#7d8590" text-anchor="end">Dec 28, 2025 &#8594; Dec 29, 2026</text>
 <text x="22" y="219.93181818181822" font-size="13" fill="#7d8590">current streak <tspan fill="#ffa657" font-weight="700">2 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#ffa657" font-weight="700">21 days</tspan></text>
 <text x="742" y="219.93181818181822" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">38</tspan> on Sep 22, 2026</text>
 </svg>
@@ -1183,7 +1184,7 @@
 </style>
 <svg fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="descId" x="16" y="16" width="358" height="178" preserveAspectRatio="xMinYMin meet" viewBox="0 0 467 195">
         <title id="titleId">Naitik Aggarwal's GitHub Stats, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 623, Total PRs: 2, Total Issues: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits: 623, Total PRs: 2, Total Issues: 0, Contributed to (last year): 0</desc>
         
 
         
@@ -1448,7 +1449,7 @@
                 <!-- Current Streak range -->
                 <g transform='translate(247.5, 145)'>
                     <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#9E9E9E' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.9s'>
-                        Dec 28, 2026
+                        Dec 29, 2026
                     </text>
                 </g>
 
